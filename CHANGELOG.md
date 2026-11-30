@@ -5,7 +5,12 @@ All notable changes to this project are documented in this file.
 This project follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [3.0.2]
+
+### Changed
+
+- Updated the "About the Product" embedded YouTube demonstration video link to the latest version (`dsDBmWtNhYM`).
+- Updated the "About the Team" embedded YouTube video link to the Sprint 04 version (`FSWKM_Bhx6E`) and adjusted the displayed duration to 08:01 minutes across all localizations.
 
 ## [3.0.1] - 2026-11-24
 
